@@ -1,6 +1,6 @@
 # Micro
 
-An open source alternative to today's centralised internet, enabling people to own their workspace, services and AI assistants.
+An open alternative to today's centralised internet, enabling people to own their workspace, services and AI assistants.
 
 - [Mu](https://github.com/micro/mu) — Your personal AI workspace.
 - [XYZ](https://github.com/micro/xyz) — Apps, agents and services for Micro.
