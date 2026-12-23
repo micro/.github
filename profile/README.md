@@ -2,7 +2,7 @@
 
 A personal AI studio. 
 
-# Tools
+## Tools
 
 Open alternatives to today's centralised services, enabling people to own their workspace, apps and AI assistants.
 
