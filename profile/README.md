@@ -1,6 +1,10 @@
 # Micro
 
-An open alternative to today's centralised services, enabling people to own their workspace, apps and AI assistants.
+A personal AI studio. 
+
+# Tools
+
+Open alternatives to today's centralised services, enabling people to own their workspace, apps and AI assistants.
 
 - [Mu](https://github.com/micro/mu) — Your personal AI workspace.
 - [XYZ](https://github.com/micro/xyz) — Apps, agents and services for Micro.
