@@ -6,4 +6,4 @@ An open source alternative to today's centralised internet, enabling people to o
 - [XYZ](https://github.com/micro/xyz) — Apps, agents and services for Micro.
 - [M3O](https://m3o.com) — Tools and APIs for agents.
 
-Everything is built on Go Micro](https://github.com/micro/go-micro).
+Everything is built on [Go Micro](https://github.com/micro/go-micro).
